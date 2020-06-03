@@ -5,6 +5,7 @@ Before knowing HOW-TO, I'd like to understand why a term (and the related techno
 ## React
 
 ## [FLUX](https://github.com/facebook/flux)
+
 From [Flux-concepts](https://github.com/facebook/flux/tree/master/examples/flux-concepts):
 
 Flux is an application pattern where data flows in one direction. The main components are:
@@ -16,14 +17,24 @@ The data flows with **Action** - either from user does something with UI (UI Act
 
 ![](https://github.com/facebook/flux/blob/master/img/flux-diagram-white-background.png)
 
-The key here are:
+### Key concepts
+1. Single dispatcher
 1. All Stores will receive Actions dispatched
 1. Store can only be mutated on responding to Action
-3. Store must emit a **change** after some data/state is changed
-4. Action should have a type, and the type should be describe the intention and be implementation agnostic, e.g., single Action of "delete-user" over 3 Actions of "delete-user-id", "clear-user-data", and "refresh-credential"
-5. Views must subscribe the **change** event of Store to keep sync with application state
+1. Store must emit a **change** after some data/state is changed
+1. Action should have a type, and the type should be describe the intention and be implementation agnostic, e.g., single Action of "delete-user" over 3 Actions of "delete-user-id", "clear-user-data", and "refresh-credential"
+1. Views must subscribe the **change** event of Store to keep sync with application state
 
-`Q: what are previous patterns? what's the benefit of forcing data to flow in single-direction?`
+### Value
+Q: what are previous patterns? what's the benefit of forcing data to flow in single-direction?
+
+MVC, which works great for small projects, but is [NOT scalable](https://facebook.github.io/flux/docs/in-depth-overview/) when project grows.
+![image](https://user-images.githubusercontent.com/13604352/83605583-05f0cd00-a52d-11ea-927e-c8f0907bead8.png)
+
+1. easy to introduce cycles, and even infinite loops
+![image](https://user-images.githubusercontent.com/13604352/83606013-c080cf80-a52d-11ea-8aeb-e2c9174fed8c.png)
+
+`Q: what is the definition of small/large projects?`
 
 `Q: how to handle async actions, and resolve conflicts?`
 
