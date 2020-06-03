@@ -2,8 +2,6 @@ As a newbie dev in web front end, I am soon flooded by all the terms. As C++ bac
 
 Before knowing HOW-TO, I'd like to understand why a term (and the related technology) is invented, what unique problem it solves and how. And lastly, what are the alternative ways to solve the problem. In other words, I'd focus on the key concepts, rather than particular implementations.
 
-## React
-
 ## [FLUX](https://github.com/facebook/flux)
 
 From [Flux-concepts](https://github.com/facebook/flux/tree/master/examples/flux-concepts):
@@ -28,10 +26,7 @@ The data flows with **Action** - either from user does something with UI (UI Act
 ### Value
 Q: what are previous patterns? what's the benefit of forcing data to flow in single-direction?
 
-MVC, which works great for small projects, but is [NOT scalable](https://facebook.github.io/flux/docs/in-depth-overview/) when project grows.
-![image](https://user-images.githubusercontent.com/13604352/83605583-05f0cd00-a52d-11ea-927e-c8f0907bead8.png)
-
-1. easy to introduce cycles, and even infinite loops
+MVC, which works great for small projects, but is [NOT scalable](https://facebook.github.io/flux/docs/in-depth-overview/) when project grows, as it is easy to introduce cycles, and even infinite loops.
 ![image](https://user-images.githubusercontent.com/13604352/83606013-c080cf80-a52d-11ea-8aeb-e2c9174fed8c.png)
 
 `Q: what is the definition of small/large projects?`
@@ -39,6 +34,13 @@ MVC, which works great for small projects, but is [NOT scalable](https://faceboo
 `Q: how to handle async actions, and resolve conflicts?`
 
 `Q: there are certain actions are view only, e.g., animation, how about those?`
+
+## React
+React is solving this - Flux now make sure the data is consistent, how to render the state performantly.
+
+TODO: describe the VirtualDOM and the diff algorithm.
+
+Q: how does that apply to our challenge.
 
 ## Redux
 
