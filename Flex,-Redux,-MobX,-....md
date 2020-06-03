@@ -29,6 +29,9 @@ Q: what are previous patterns? what's the benefit of forcing data to flow in sin
 MVC, which works great for small projects, but is [NOT scalable](https://facebook.github.io/flux/docs/in-depth-overview/) when project grows, as it is easy to introduce cycles, and even infinite loops.
 ![image](https://user-images.githubusercontent.com/13604352/83606013-c080cf80-a52d-11ea-8aeb-e2c9174fed8c.png)
 
+As comparison, below is the Flux data flow diagram:
+![image](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-explained-1300w.png)
+
 `Q: what is the definition of small/large projects?`
 
 `Q: how to handle async actions, and resolve conflicts?`
