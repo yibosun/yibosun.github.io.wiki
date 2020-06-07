@@ -1,6 +1,8 @@
 # Hidden Technical Debt in Machine Learning System, NIPS 2015
 
-[论文pdf](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)   [论文解读](https://www.youtube.com/watch?v=ReUD8ecFGCU) 
+[论文pdf](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf)
+
+[![论文解读](http://img.youtube.com/vi/ReUD8ecFGCU/0.jpg)](https://youtu.be/ReUD8ecFGCU "Hidden Technical Debt in Machine Learning Systems")
 
 ### Complex models erode boundaries
 
