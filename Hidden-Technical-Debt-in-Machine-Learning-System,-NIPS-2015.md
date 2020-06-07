@@ -12,7 +12,7 @@
 4. Unstable Data Dependencies
 5. Underutilized Data Dependencies
 
-![image-20200607123851486](images\image-20200607123851486.png)
+
 
 ### Feedback Loops
 ### ML-system Anti-Patterns
